@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The World in One Day - Friday 27 November 2026</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1024px; height:1024px; background:#0b1626; }
+body { font-family:Arial, Helvetica, sans-serif; color:#f2ede3; }
+.board { width:1024px; height:1024px; padding:12px 14px 10px 14px; background:#0b1626; overflow:hidden; }
+.masthead { display:flex; justify-content:space-between; border-bottom:3px solid #d9a441; padding-bottom:7px; }
+.mast-left { width:830px; }
+.dateline { font-size:15px; letter-spacing:3px; color:#d9a441; font-weight:bold; }
+h1 { font-family:Georgia, 'Times New Roman', serif; font-size:42px; line-height:1.04; letter-spacing:1px; color:#f7f2e6; }
+.sub { font-size:13px; line-height:1.3; color:#cfe0f2; margin-top:2px; }
+.meta { font-size:9px; letter-spacing:1.5px; color:#8fa8c4; margin-top:3px; }
+.globe { width:104px; height:104px; flex:none; margin-top:2px; }
+.regionpills { display:flex; gap:4px; margin-top:4px; }
+.regionpills span { font-size:8px; letter-spacing:0.5px; background:#12233a; border:1px solid #2a4368; color:#cdd9e8; padding:2px 5px; }
+.leads { display:grid; grid-template-columns:1fr 1fr 1fr; gap:8px; margin-top:8px; }
+.lead { background:#12233a; border:1px solid #2a4368; padding:7px; height:190px; overflow:hidden; }
+.lead .art { height:100px; background:#1d3a5f; overflow:hidden; }
+.lead .art svg { display:block; width:100%; height:100%; }
+.lead h2 { font-family:Georgia, 'Times New Roman', serif; font-size:16.5px; line-height:1.15; margin:6px 0 4px; color:#f7f2e6; }
+.lead p { font-size:11px; line-height:1.35; color:#d7e2ee; }
+.tagrow { display:flex; justify-content:space-between; align-items:center; margin-top:6px; font-size:8.5px; letter-spacing:0.4px; }
+.tag { font-weight:bold; padding:1px 5px; letter-spacing:0.5px; }
+.confirmed { background:#1f6f4a; color:#eafff3; }
+.reported { background:#8a6d1f; color:#fff3d0; }
+.src { color:#8fa8c4; }
+.cards { display:grid; grid-template-columns:repeat(5, 1fr); gap:8px; margin-top:7px; }
+.card { background:#101f33; border:1px solid #243d5e; padding:6px; height:132px; overflow:hidden; }
+.card .art { height:52px; background:#1d3a5f; overflow:hidden; }
+.card .art svg { display:block; width:100%; height:100%; }
+.card h3 { font-family:Georgia, 'Times New Roman', serif; font-size:11.5px; line-height:1.2; margin:5px 0 3px; color:#f7f2e6; }
+.card p { font-size:9px; line-height:1.3; color:#cdd9e8; }
+.card .tagrow { margin-top:4px; font-size:8px; }
+.stats { display:grid; grid-template-columns:repeat(6, 1fr); gap:8px; margin-top:7px; background:#d9a441; color:#0b1626; padding:6px 10px; height:44px; }
+.stat b { font-size:20px; display:block; line-height:1.05; }
+.stat span { font-size:8.5px; line-height:1.2; display:block; }
+.mid { display:grid; grid-template-columns:420px 1fr; gap:8px; margin-top:7px; }
+.mapbox { background:#0f1d31; border:1px solid #2a4368; padding:6px; height:142px; overflow:hidden; }
+.mapbox h4, .datecheck h4, .briefs h4 { font-size:10px; letter-spacing:2px; color:#d9a441; margin-bottom:3px; }
+.mapbox svg { display:block; width:100%; height:114px; }
+.datecheck { background:#12233a; border:1px solid #8a6d1f; padding:6px 8px; height:142px; overflow:hidden; }
+.datecheck ul { list-style:none; font-size:9.5px; line-height:1.5; color:#d7e2ee; columns:2; column-gap:14px; }
+.datecheck li:before { content:"- "; color:#d9a441; font-weight:bold; }
+.briefs { margin-top:7px; background:#0f1d31; border:1px solid #2a4368; padding:5px 8px; height:146px; overflow:hidden; }
+.briefcols { display:grid; grid-template-columns:1fr 1fr 1fr; gap:0 16px; }
+.briefcols > div { min-width:0; }
+.brief { font-size:10px; line-height:1.35; color:#d7e2ee; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.brief b { color:#f2ede3; }
+.brief .rg { color:#8fa8c4; font-size:8.5px; }
+footer { display:flex; justify-content:space-between; gap:16px; margin-top:7px; font-size:9px; line-height:1.4; color:#cdd9e8; border-top:1px solid #2a4368; padding-top:4px; }
+footer b { color:#d9a441; letter-spacing:1px; }
+</style>
+</head>
+<body>
+<div class="board">
+
+<header class="masthead">
+  <div class="mast-left">
+    <div class="dateline">FRIDAY 27 NOVEMBER 2026</div>
+    <h1>THE WORLD IN ONE DAY</h1>
+    <div class="sub">EU summit ends without a budget deal - New Zealand's coalition falls one seat short - Zelensky rebukes Trump's "friend" Putin</div>
+    <div class="meta">38 STORIES - 7 REGIONS - 3 LEADS - 10 CARDS - 25 BRIEFS - ALL TIMES UTC UNLESS STATED</div>
+    <div class="regionpills"><span>EUROPE 15</span><span>MIDDLE EAST 5</span><span>ASIA 7</span><span>AMERICAS 6</span><span>AFRICA 1</span><span>OCEANIA 1</span><span>WORLD 3</span></div>
+  </div>
+  <svg class="globe" viewBox="0 0 104 104" aria-label="Globe">
+    <circle cx="52" cy="52" r="49" fill="#16395e" stroke="#d9a441" stroke-width="2"/>
+    <ellipse cx="52" cy="52" rx="49" ry="20" fill="none" stroke="#3f6d9e" stroke-width="1"/>
+    <ellipse cx="52" cy="52" rx="20" ry="49" fill="none" stroke="#3f6d9e" stroke-width="1"/>
+    <ellipse cx="52" cy="52" rx="36" ry="49" fill="none" stroke="#3f6d9e" stroke-width="0.7"/>
+    <line x1="3" y1="52" x2="101" y2="52" stroke="#3f6d9e" stroke-width="0.7"/>
+    <path d="M18 38 L28 30 L40 34 L38 44 L28 48 L20 46 Z" fill="#c8b98a"/>
+    <path d="M22 58 L34 54 L40 62 L34 74 L24 70 Z" fill="#c8b98a"/>
+    <path d="M58 26 L76 22 L84 30 L76 40 L62 38 Z" fill="#c8b98a"/>
+    <path d="M56 52 L74 48 L82 58 L74 72 L60 66 Z" fill="#c8b98a"/>
+    <path d="M70 78 L82 76 L86 84 L76 88 Z" fill="#c8b98a"/>
+  </svg>
+</header>
+
+<section class="leads">
+  <article class="lead">
+    <div class="art">
+      <svg viewBox="0 0 300 100" preserveAspectRatio="xMidYMid slice">
+        <rect width="300" height="100" fill="#24466e"/>
+        <rect y="62" width="300" height="38" fill="#16304f"/>
+        <circle cx="150" cy="30" r="16" fill="#1d3a5f" stroke="#d9a441" stroke-width="1.5"/>
+        <g fill="#d9a441"><circle cx="150" cy="18" r="1.2"/><circle cx="159" cy="22" r="1.2"/><circle cx="162" cy="30" r="1.2"/><circle cx="159" cy="38" r="1.2"/><circle cx="150" cy="42" r="1.2"/><circle cx="141" cy="38" r="1.2"/><circle cx="138" cy="30" r="1.2"/><circle cx="141" cy="22" r="1.2"/></g>
+        <rect x="30" y="66" width="240" height="8" rx="2" fill="#0b1626"/>
+        <rect x="40" y="74" width="220" height="4" fill="#2a4368"/>
+        <g fill="#8ba7cf"><circle cx="60" cy="58" r="9"/><rect x="48" y="64" width="24" height="12" rx="4"/><circle cx="110" cy="58" r="9"/><rect x="98" y="64" width="24" height="12" rx="4"/><circle cx="150" cy="56" r="10"/><rect x="137" y="64" width="26" height="13" rx="4"/><circle cx="192" cy="58" r="9"/><rect x="180" y="64" width="24" height="12" rx="4"/><circle cx="242" cy="58" r="9"/><rect x="230" y="64" width="24" height="12" rx="4"/></g>
+        <rect x="132" y="68" width="36" height="10" fill="#f2ede3"/><rect x="135" y="70" width="30" height="1.5" fill="#8fa8c4"/><rect x="135" y="73" width="24" height="1.5" fill="#8fa8c4"/>
+        <g><rect x="20" y="18" width="4" height="42" fill="#c8b98a"/><rect x="24" y="18" width="16" height="10" fill="#1f4d8a"/><rect x="280" y="18" width="4" height="42" fill="#c8b98a"/><rect x="264" y="18" width="16" height="10" fill="#7a1f1f"/></g>
+        <text x="150" y="96" text-anchor="middle" font-size="9" fill="#d9a441" font-family="Arial">BRUSSELS - NO DEAL</text>
+      </svg>
+    </div>
+    <h2>EU SUMMIT ENDS WITHOUT A DEAL</h2>
+    <p>No 1.58 trillion euro budget agreed in Brussels, but 24 states back a 45 billion euro loan for Ukraine. Costa and von der Leyen briefed reporters at 07:51 Fri.</p>
+    <div class="tagrow"><span><span class="tag confirmed">CONFIRMED</span> <span class="src">REUTERS</span></span><span class="src">FRI 27 NOV</span></div>
+  </article>
+  <article class="lead">
+    <div class="art">
+      <svg viewBox="0 0 300 100" preserveAspectRatio="xMidYMid slice">
+        <rect width="300" height="100" fill="#1e4d3a"/>
+        <rect y="70" width="300" height="30" fill="#123528"/>
+        <path d="M30 78 Q150 18 270 78 L270 84 L30 84 Z" fill="#2e7d6b"/>
+        <g fill="#d9a441"><rect x="70" y="52" width="14" height="10"/><rect x="92" y="46" width="14" height="10"/><rect x="114" y="42" width="14" height="10"/><rect x="136" y="40" width="14" height="10"/><rect x="158" y="40" width="14" height="10"/><rect x="180" y="42" width="14" height="10"/><rect x="202" y="46" width="14" height="10"/><rect x="224" y="52" width="14" height="10"/></g>
+        <g fill="#8fa8c4"><rect x="70" y="64" width="14" height="8"/><rect x="92" y="60" width="14" height="8"/><rect x="114" y="58" width="14" height="8"/><rect x="136" y="56" width="14" height="8"/><rect x="158" y="56" width="14" height="8"/><rect x="180" y="58" width="14" height="8"/><rect x="202" y="60" width="14" height="8"/><rect x="224" y="64" width="14" height="8"/></g>
+        <rect x="138" y="66" width="24" height="14" fill="#0b1626"/><circle cx="150" cy="60" r="7" fill="#0b1626"/>
+        <rect x="128" y="80" width="44" height="6" fill="#d9a441"/>
+        <text x="60" y="30" font-size="16" font-weight="bold" fill="#f2ede3" font-family="Arial">65</text>
+        <text x="228" y="30" font-size="16" font-weight="bold" fill="#d9a441" font-family="Arial">7</text>
+        <text x="150" y="96" text-anchor="middle" font-size="9" fill="#d9a441" font-family="Arial">WELLINGTON - HUNG HOUSE</text>
+      </svg>
+    </div>
+    <h2>NEW ZEALAND: COALITION ONE SEAT SHORT</h2>
+    <p>Final count gives the coalition 65 seats in a 130-seat house, one short of a majority. Newcomer Opportunity, with 7 seats, holds the balance.</p>
+    <div class="tagrow"><span><span class="tag confirmed">CONFIRMED</span> <span class="src">REUTERS</span></span><span class="src">FRI 27 NOV</span></div>
+  </article>
+  <article class="lead">
+    <div class="art">
+      <svg viewBox="0 0 300 100" preserveAspectRatio="xMidYMid slice">
+        <rect width="300" height="100" fill="#3a2a1e"/>
+        <rect x="0" y="0" width="150" height="100" fill="#24466e"/>
+        <rect x="150" y="0" width="150" height="100" fill="#4a2c2c"/>
+        <rect x="20" y="14" width="56" height="66" fill="#f2ede3" stroke="#0b1626" stroke-width="2"/>
+        <circle cx="48" cy="38" r="12" fill="#0b1626"/><rect x="34" y="52" width="28" height="20" rx="6" fill="#0b1626"/>
+        <rect x="20" y="84" width="56" height="8" fill="#d9a441"/><text x="48" y="91" text-anchor="middle" font-size="6" fill="#0b1626" font-family="Arial">TRUMP</text>
+        <rect x="224" y="14" width="56" height="66" fill="#f2ede3" stroke="#0b1626" stroke-width="2"/>
+        <circle cx="252" cy="38" r="12" fill="#0b1626"/><rect x="238" y="52" width="28" height="20" rx="6" fill="#0b1626"/>
+        <rect x="224" y="84" width="56" height="8" fill="#d9a441"/><text x="252" y="91" text-anchor="middle" font-size="6" fill="#0b1626" font-family="Arial">PUTIN</text>
+        <line x1="150" y1="8" x2="150" y2="92" stroke="#d9a441" stroke-width="2"/>
+        <circle cx="150" cy="50" r="13" fill="#c0392b"/><text x="150" y="54" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff" font-family="Arial">X</text>
+        <rect x="96" y="62" width="108" height="20" fill="#0b1626"/><text x="150" y="76" text-anchor="middle" font-size="9" fill="#f2ede3" font-family="Arial">BBC INTERVIEW</text>
+        <circle cx="150" cy="16" r="4" fill="#d9a441"/>
+        <text x="150" y="94" text-anchor="middle" font-size="8" fill="#d9a441" font-family="Arial">KYIV - "HE CAN'T BE A FRIEND"</text>
+      </svg>
+    </div>
+    <h2>ZELENSKY: PUTIN IS NO FRIEND</h2>
+    <p>"He's an aggressor... and a killer. He can't be a friend," Zelensky tells the BBC, likening Trump's "friend" Putin to Hitler.</p>
+    <div class="tagrow"><span><span class="tag confirmed">CONFIRMED</span> <span class="src">BBC</span></span><span class="src">FRI 27 NOV</span></div>
+  </article>
+</section>
+
+<section class="cards">
+  <article class="card">
+    <div class="art">
+      <svg viewBox="0 0 180 56" preserveAspectRatio="xMidYMid slice">
+        <rect width="180" height="56" fill="#5a4632"/><rect y="40" width="180" height="16" fill="#b98a4a"/>
+        <circle cx="150" cy="12" r="9" fill="#e8a13c"/><path d="M138 14 L150 4 L162 14 L158 16 L142 16 Z" fill="#f2c14e"/>
+        <rect x="20" y="18" width="26" height="22" fill="#0b1626"/><circle cx="33" cy="18" r="9" fill="none" stroke="#cdd9e8" stroke-width="2"/><line x1="33" y1="18" x2="33" y2="40" stroke="#cdd9e8" stroke-width="2"/>
+        <path d="M70 20 L96 14 L118 20 L110 26 L78 26 Z" fill="#2a2a2a"/><circle cx="83" cy="30" r="2" fill="#f2ede3"/><circle cx="102" cy="30" r="2" fill="#f2ede3"/>
+        <path d="M60 44 Q70 30 84 38 Q96 28 110 38 Q124 30 136 42 L60 44 Z" fill="#e8a13c" opacity="0.85"/>
+        <text x="90" y="53" text-anchor="middle" font-size="7" fill="#0b1626" font-family="Arial">KUWAIT - DRONE STRIKE</text>
+      </svg>
+    </div>
+    <h3>DRONE KILLS TWO ITALIANS IN KUWAIT</h3>
+    <p>Attack Thu 26 Nov on an air-defence station. Kuwait and Italy blame Iran. Tehran denies any role and offers a joint probe.</p>
+    <div class="tagrow"><span><span class="tag reported">REPORTED</span> <span class="src">REUTERS</span></span><span class="src">THU 26 NOV</span></div>
+  </article>
+  <article class="card">
+    <div class="art">
+      <svg viewBox="0 0 180 56" preserveAspectRatio="xMidYMid slice">
+        <rect width="180" height="56" fill="#0d1b2e"/>
+        <circle cx="150" cy="11" r="8" fill="#e8e4d0"/>
+        <g fill="#16304f"><rect x="8" y="30" width="14" height="26"/><rect x="26" y="22" width="12" height="34"/><rect x="42" y="34" width="16" height="22"/><rect x="62" y="26" width="10" height="30"/><rect x="76" y="32" width="18" height="24"/></g>
+        <rect x="100" y="18" width="6" height="38" fill="#16304f"/><path d="M100 18 L103 6 L106 18 Z" fill="#16304f"/>
+        <path d="M118 40 Q126 22 138 30 Q150 20 160 34 Q170 26 176 38 L176 56 L118 56 Z" fill="#5a6b7d" opacity="0.9"/>
+        <path d="M128 44 Q134 34 142 40 Q150 32 158 42 L158 48 L128 48 Z" fill="#e8a13c" opacity="0.8"/>
+        <text x="90" y="53" text-anchor="middle" font-size="7" fill="#f2ede3" font-family="Arial">GAZA - OVERNIGHT STRIKES</text>
+      </svg>
+    </div>
+    <h3>ISRAELI STRIKES KILL 10 IN GAZA</h3>
+    <p>Strikes overnight 26-27 Nov; hospitals report 10 killed. Hamas weighs its reply as the ceasefire frays.</p>
+    <div class="tagrow"><span><span class="tag reported">REPORTED</span> <span class="src">TBS / FRANCE 24</span></span><span class="src">OVERNIGHT</span></div>
+  </article>
+  <article class="card">
+    <div class="art">
+      <svg viewBox="0 0 180 56" preserveAspectRatio="xMidYMid slice">
+        <rect width="180" height="56" fill="#1f4d3a"/>
+        <rect x="14" y="24" width="30" height="24" fill="#d9a441"/><path d="M20 24 L28 14 L36 24 Z" fill="#d9a441"/><rect x="26" y="14" width="4" height="8" fill="#0b1626"/>
+        <rect x="50" y="18" width="34" height="30" fill="#c0392b"/><path d="M58 18 L66 8 L74 18 Z" fill="#c0392b"/><rect x="64" y="8" width="4" height="8" fill="#0b1626"/>
+        <rect x="90" y="28" width="28" height="20" fill="#2a6db0"/><path d="M96 28 L103 19 L110 28 Z" fill="#2a6db0"/>
+        <rect x="124" y="10" width="44" height="16" fill="#f2ede3"/><text x="146" y="21" text-anchor="middle" font-size="9" font-weight="bold" fill="#0b1626" font-family="Arial">$12.9bn</text>
+        <rect x="126" y="30" width="40" height="14" fill="#0b1626"/><text x="146" y="40" text-anchor="middle" font-size="8" fill="#f2ede3" font-family="Arial">STRIKE</text>
+        <text x="90" y="53" text-anchor="middle" font-size="7" fill="#f2ede3" font-family="Arial">BLACK FRIDAY</text>
+      </svg>
+    </div>
+    <h3>BLACK FRIDAY: $12.9BN FORECAST</h3>
+    <p>Adobe forecasts $12.9bn in US online sales, up 9.2%. Amazon workers strike in 20 countries, Nov 27-30.</p>
+    <div class="tagrow"><span><span class="tag confirmed">CONFIRMED</span> <span class="src">ADOBE</span></span><span class="src">FRI 27 NOV</span></div>
+  </article>
+  <article class="card">
+    <div class="art">
+      <svg viewBox="0 0 180 56" preserveAspectRatio="xMidYMid slice">
+        <rect width="180" height="56" fill="#16304f"/>
+        <rect x="8" y="20" width="6" height="36" fill="#0b1626"/><rect x="4" y="14" width="14" height="6" fill="#0b1626"/><rect x="6" y="8" width="10" height="6" fill="#d9a441"/>
+        <polyline points="24,48 50,38 76,42 104,26 130,30 168,10" fill="none" stroke="#7fb069" stroke-width="3"/>
+        <g fill="#7fb069"><circle cx="50" cy="38" r="3"/><circle cx="76" cy="42" r="3"/><circle cx="104" cy="26" r="3"/><circle cx="130" cy="30" r="3"/><circle cx="168" cy="10" r="3"/></g>
+        <g fill="#2a6db0"><rect x="34" y="44" width="6" height="8"/><rect x="58" y="40" width="6" height="12"/><rect x="84" y="34" width="6" height="18"/><rect x="110" y="28" width="6" height="24"/><rect x="136" y="20" width="6" height="32"/></g>
+        <text x="150" y="52" text-anchor="middle" font-size="8" font-weight="bold" fill="#7fb069" font-family="Arial">+4.3%</text>
+      </svg>
+    </div>
+    <h3>ASIAN STOCKS SURGE ON BEIJING PLEDGE</h3>
+    <p>Fri closes: Kospi +4.3% to 4,915.68, Shanghai +3.7%, Nikkei +2.1% as China pledges market support.</p>
+    <div class="tagrow"><span><span class="tag confirmed">CONFIRMED</span> <span class="src">AP</span></span><span class="src">FRI 27 NOV</span></div>
+  </article>
+  <article class="card">
+    <div class="art">
+      <svg viewBox="0 0 180 56" preserveAspectRatio="xMidYMid slice">
+        <rect width="180" height="56" fill="#1a2c44"/>
+        <ellipse cx="90" cy="16" rx="60" ry="12" fill="#2a4368"/><ellipse cx="70" cy="12" rx="34" ry="9" fill="#3f5a7d"/>
+        <g stroke="#8fa8c4" stroke-width="1.5"><line x1="40" y1="26" x2="34" y2="40"/><line x1="70" y1="26" x2="66" y2="40"/><line x1="100" y1="26" x2="104" y2="40"/><line x1="130" y1="26" x2="134" y2="40"/><line x1="160" y1="26" x2="164" y2="40"/></g>
+        <path d="M120 24 L132 40 L126 40 L138 52 L118 34 L124 34 Z" fill="#f2c14e"/>
+        <line x1="30" y1="48" x2="30" y2="30" stroke="#0b1626" stroke-width="3"/><line x1="22" y1="34" x2="38" y2="34" stroke="#0b1626" stroke-width="2"/><line x1="30" y1="30" x2="22" y2="26" stroke="#0b1626" stroke-width="2"/><line x1="30" y1="30" x2="38" y2="26" stroke="#0b1626" stroke-width="2"/>
+        <ellipse cx="150" cy="44" rx="16" ry="8" fill="#c0392b"/><rect x="146" y="34" width="8" height="10" fill="#c0392b"/>
+        <text x="90" y="53" text-anchor="middle" font-size="7" fill="#f2ede3" font-family="Arial">THANKSGIVING STORM</text>
+      </svg>
+    </div>
+    <h3>STORM LEAVES 800,000 IN THE DARK</h3>
+    <p>800,000+ without power at 1 a.m. ET Fri after a Thanksgiving bomb cyclone. Macy's parade moves to Sat.</p>
+    <div class="tagrow"><span><span class="tag confirmed">CONFIRMED</span> <span class="src">CNN</span></span><span class="src">FRI 27 NOV</span></div>
+  </article>
+  <article class="card">
+    <div class="art">
+      <svg viewBox="0 0 180 56" preserveAspectRatio="xMidYMid slice">
+        <rect width="180" height="56" fill="#3a2a1e"/>
+        <rect y="44" width="180" height="12" fill="#1e1408"/>
+        <rect x="14" y="14" width="10" height="30" fill="#5a6b7d"/><rect x="30" y="8" width="12" height="36" fill="#7a8b9d"/><rect x="48" y="18" width="9" height="26" fill="#5a6b7d"/>
+        <rect x="70" y="10" width="16" height="34" fill="#8fa8c4"/><circle cx="78" cy="8" r="5" fill="#8fa8c4"/>
+        <rect x="94" y="20" width="30" height="24" fill="#4a5a6b"/><rect x="130" y="26" width="24" height="18" fill="#3a4a5b"/>
+        <path d="M40 12 Q46 2 52 10 Q58 0 64 10 Q60 16 52 14 Q46 18 40 12 Z" fill="#e8a13c"/>
+        <path d="M110 44 Q120 30 132 40 Q144 28 158 40 L158 44 Z" fill="#c0392b" opacity="0.85"/>
+        <text x="90" y="53" text-anchor="middle" font-size="7" fill="#f2ede3" font-family="Arial">JAZAN REFINERY</text>
+      </svg>
+    </div>
+    <h3>STRIKE KILLS WORKER AT JAZAN REFINERY</h3>
+    <p>Houthi projectile hits Aramco's Jazan refinery Thu 26 Nov, killing one worker. Ras Tanura hit unconfirmed.</p>
+    <div class="tagrow"><span><span class="tag reported">REPORTED</span> <span class="src">REUTERS</span></span><span class="src">THU 26 NOV</span></div>
+  </article>
+  <article class="card">
+    <div class="art">
+      <svg viewBox="0 0 180 56" preserveAspectRatio="xMidYMid slice">
+        <rect width="180" height="56" fill="#2c1a1a"/>
+        <g fill="#d9a441"><circle cx="30" cy="12" r="2"/><circle cx="60" cy="8" r="2"/><circle cx="90" cy="12" r="2"/><circle cx="120" cy="8" r="2"/><circle cx="150" cy="12" r="2"/></g>
+        <rect x="60" y="34" width="60" height="8" fill="#0b1626"/><circle cx="66" cy="42" r="4" fill="#0b1626"/><circle cx="114" cy="42" r="4" fill="#0b1626"/>
+        <rect x="86" y="10" width="8" height="26" rx="3" fill="#cdd9e8"/><path d="M86 10 L90 2 L94 10 Z" fill="#c0392b"/>
+        <circle cx="140" cy="18" r="10" fill="none" stroke="#8fa8c4" stroke-width="2"/><circle cx="140" cy="18" r="5" fill="none" stroke="#8fa8c4" stroke-width="1.5"/><circle cx="140" cy="18" r="1.5" fill="#8fa8c4"/>
+        <rect x="20" y="44" width="70" height="8" fill="#8a6d1f"/><text x="55" y="50" text-anchor="middle" font-size="6" fill="#fff3d0" font-family="Arial">ARSENAL</text>
+        <text x="130" y="52" font-size="7" fill="#d9a441" font-family="Arial">PYONGYANG</text>
+      </svg>
+    </div>
+    <h3>KIM ORDERS BIGGER ARSENAL</h3>
+    <p>Tour Nov 25, reported Nov 26. Pyongyang reportedly halts arms aid to Moscow, unconfirmed.</p>
+    <div class="tagrow"><span><span class="tag reported">REPORTED</span> <span class="src">KCNA / BRIEV</span></span><span class="src">FRI 27 NOV</span></div>
+  </article>
+  <article class="card">
+    <div class="art">
+      <svg viewBox="0 0 180 56" preserveAspectRatio="xMidYMid slice">
+        <rect width="180" height="40" fill="#2a6db0"/><rect y="40" width="180" height="16" fill="#1d4d80"/>
+        <path d="M20 34 Q40 28 60 34 Q80 28 100 34 Q120 28 140 34 Q160 28 180 34 L180 56 L20 56 Z" fill="#2a6db0"/>
+        <path d="M30 34 Q45 26 60 32 Q75 24 90 32 Q110 26 130 34 L130 40 L30 40 Z" fill="#f2ede3" opacity="0.85"/>
+        <path d="M60 36 L120 36 L112 26 L70 26 Z" fill="#0b1626"/><rect x="82" y="18" width="16" height="8" fill="#0b1626"/>
+        <path d="M130 40 L160 34 L166 40 Z" fill="#e8a13c"/><rect x="140" y="30" width="14" height="6" fill="#c0392b"/>
+        <circle cx="160" cy="46" r="6" fill="none" stroke="#f2ede3" stroke-width="2"/><circle cx="160" cy="46" r="2" fill="#f2ede3"/>
+        <text x="90" y="53" text-anchor="middle" font-size="7" fill="#f2ede3" font-family="Arial">IBIZA - TANKER CAPSIZES</text>
+      </svg>
+    </div>
+    <h3>TANKER CAPSIZES OFF IBIZA; ONE DEAD</h3>
+    <p>Med Emre capsized Thu 26 Nov with 7,000 t of diesel. 17 rescued, one died. No significant spill yet.</p>
+    <div class="tagrow"><span><span class="tag confirmed">CONFIRMED</span> <span class="src">REUTERS</span></span><span class="src">THU 26 NOV</span></div>
+  </article>
+  <article class="card">
+    <div class="art">
+      <svg viewBox="0 0 180 56" preserveAspectRatio="xMidYMid slice">
+        <rect width="180" height="56" fill="#1a2c44"/>
+        <rect x="14" y="10" width="52" height="36" rx="3" fill="#1f3a5f" stroke="#d9a441" stroke-width="1.5"/>
+        <circle cx="40" cy="24" r="8" fill="none" stroke="#d9a441" stroke-width="1.5"/><path d="M36 24 L40 20 L44 24 L40 28 Z" fill="#d9a441"/>
+        <text x="40" y="42" text-anchor="middle" font-size="7" fill="#f2ede3" font-family="Arial">PASSPORT</text>
+        <polyline points="80,14 80,44 100,34 122,38 160,20" fill="none" stroke="#c0392b" stroke-width="3"/>
+        <path d="M160 20 L150 18 L156 28 Z" fill="#c0392b"/>
+        <text x="130" y="52" text-anchor="middle" font-size="10" font-weight="bold" fill="#f2ede3" font-family="Arial">77,000</text>
+        <path d="M84 50 L96 46 L108 50 L104 54 L88 54 Z" fill="#8fa8c4"/>
+        <text x="90" y="12" font-size="7" fill="#8fa8c4" font-family="Arial">LONDON</text>
+      </svg>
+    </div>
+    <h3>UK NET MIGRATION FALLS TO 77,000</h3>
+    <p>ONS, Thu 26 Nov: lowest since 1997, down from 204,000. Figures are provisional.</p>
+    <div class="tagrow"><span><span class="tag confirmed">CONFIRMED</span> <span class="src">ONS</span></span><span class="src">THU 26 NOV</span></div>
+  </article>
+  <article class="card">
+    <div class="art">
+      <svg viewBox="0 0 180 56" preserveAspectRatio="xMidYMid slice">
+        <rect width="180" height="40" fill="#24466e"/><rect y="40" width="180" height="16" fill="#16304f"/>
+        <rect x="10" y="30" width="120" height="10" fill="#0b1626"/><rect x="14" y="22" width="20" height="8" fill="#f2ede3"/><rect x="100" y="18" width="8" height="12" fill="#f2ede3"/>
+        <g><rect x="20" y="12" width="16" height="10" fill="#c0392b"/><rect x="40" y="12" width="16" height="10" fill="#2a6db0"/><rect x="60" y="12" width="16" height="10" fill="#7fb069"/><rect x="80" y="12" width="16" height="10" fill="#d9a441"/></g>
+        <path d="M22 40 L40 34 L58 40 L76 34 L94 40 L112 34 L130 40" fill="none" stroke="#8fa8c4" stroke-width="1.5"/>
+        <circle cx="150" cy="16" r="13" fill="#f2ede3"/><text x="150" y="21" text-anchor="middle" font-size="14" font-weight="bold" fill="#0b1626" font-family="Arial">%</text>
+        <text x="90" y="53" text-anchor="middle" font-size="7" fill="#f2ede3" font-family="Arial">TARIFFS - PROPOSED</text>
+      </svg>
+    </div>
+    <h3>PARTNERS REJECT TRUMP TARIFF PLAN</h3>
+    <p>Announced Wed 25 Nov; China, Japan and the EU push back Thu. Rates are proposed, not in effect.</p>
+    <div class="tagrow"><span><span class="tag confirmed">CONFIRMED</span> <span class="src">REUTERS</span></span><span class="src">WED 25 NOV</span></div>
+  </article>
+</section>
+
+<section class="stats">
+  <div class="stat"><b>45bn euro</b><span>EU Ukraine loan backed by 24 states</span></div>
+  <div class="stat"><b>65 seats</b><span>NZ coalition, one short of a majority</span></div>
+  <div class="stat"><b>$12.9bn</b><span>Adobe Black Friday online forecast</span></div>
+  <div class="stat"><b>800,000+</b><span>US storm outages at 1 a.m. ET Fri</span></div>
+  <div class="stat"><b>+4.3%</b><span>Kospi closes Fri at 4,915.68</span></div>
+  <div class="stat"><b>12,021</b><span>Congo Ebola cases, Thu 26 Nov</span></div>
+</section>
+
+<section class="mid">
+  <div class="mapbox">
+    <h4>WORLD MAP - WHERE THE NEWS HAPPENED</h4>
+    <svg viewBox="0 0 360 132" preserveAspectRatio="xMidYMid meet">
+      <rect width="360" height="132" fill="#12294a"/>
+      <g fill="#3f6d9e" stroke="#7fa8cc" stroke-width="0.6">
+        <polygon points="12,17 40,14 60,13 85,7 105,13 120,22 125,31 110,35 105,40 100,46 90,51 83,54 75,51 65,44 55,36 55,30 40,22 25,23"/>
+        <polygon points="135,22 150,14 125,10 120,14"/>
+        <polygon points="100,58 120,62 130,66 140,73 130,84 120,95 110,104 107,91 100,80 100,66"/>
+        <polygon points="170,39 180,33 190,33 200,25 210,22 220,16 210,14 200,14 190,20 185,23 175,29 170,34"/>
+        <polygon points="163,55 170,44 190,40 210,42 220,45 230,57 220,69 215,80 210,88 200,91 192,79 189,63 172,62 165,58"/>
+        <polygon points="220,14 240,14 260,12 280,10 300,12 320,13 340,14 360,17 350,22 340,25 320,33 310,40 300,47 290,51 285,58 280,60 270,51 260,55 250,51 240,47 230,45 225,40 220,36 220,25 225,18"/>
+        <polygon points="293,82 310,74 325,77 333,86 330,93 320,93 310,89 295,91 293,84"/>
+      </g>
+      <g fill="#d9a441" stroke="#fff" stroke-width="0.7">
+        <circle cx="184" cy="29" r="2.6"/><circle cx="211" cy="29" r="2.6"/><circle cx="180" cy="28" r="2.6"/><circle cx="181" cy="37" r="2.6"/>
+        <circle cx="228" cy="44" r="2.6"/><circle cx="215" cy="43" r="2.6"/><circle cx="223" cy="54" r="2.6"/>
+        <circle cx="309" cy="40" r="2.6"/><circle cx="303" cy="35" r="2.6"/>
+        <circle cx="355" cy="96" r="2.6"/><circle cx="108" cy="34" r="2.6"/><circle cx="100" cy="40" r="2.6"/><circle cx="92" cy="35" r="2.6"/>
+      </g>
+      <g font-family="Arial" font-size="6.5" fill="#f2ede3">
+        <text x="150" y="20">LONDON</text><text x="187" y="20">BRUSSELS</text><text x="214" y="40">KYIV</text>
+        <text x="160" y="47">IBIZA</text><text x="219" y="47">GAZA</text><text x="232" y="38">KUWAIT</text>
+        <text x="226" y="64">JAZAN</text><text x="296" y="30">PYONGYANG</text><text x="312" y="48">SEOUL</text>
+        <text x="312" y="96">WELLINGTON</text><text x="86" y="27">NEW YORK</text><text x="76" y="47">WASHINGTON</text><text x="60" y="30">USA</text>
+      </g>
+    </svg>
+  </div>
+  <div class="datecheck">
+    <h4>DATE CHECK - FILED 26 NOV OR EARLIER, NOT 27 NOV NEWS</h4>
+    <ul>
+      <li>Kuwait drone strike - Thu 26 Nov</li>
+      <li>Gaza, 10 killed - Thu 26 Nov</li>
+      <li>Ibiza tanker capsizes - Thu 26 Nov</li>
+      <li>Jazan refinery strike - Thu 26 Nov</li>
+      <li>UK net migration, ONS - Thu 26 Nov</li>
+      <li>Depardieu trial ruling - Thu 26 Nov</li>
+      <li>Germany synagogue plot arrests - Thu 26 Nov</li>
+      <li>De Cos chosen as ECB chief - Thu 26 Nov</li>
+      <li>Congo Ebola, 12,021 cases - Thu 26 Nov</li>
+      <li>Kushner-Witkoff-Putin Moscow meeting - 12 Nov, two weeks old</li>
+    </ul>
+  </div>
+</section>
+
+<section class="briefs">
+  <h4>THE REST OF THE DAY - 25 BRIEFS</h4>
+  <div class="briefcols">
+    <div>
+      <div class="brief"><b>Depardieu</b> to stand trial for rape - Thu 26 Nov. <span class="rg">EUROPE</span></div>
+      <div class="brief"><b>Germany</b> arrests two Iraqis over Iran-linked synagogue plot. <span class="rg">EUROPE</span></div>
+      <div class="brief"><b>De Cos</b> chosen as next ECB chief - Thu 26 Nov. <span class="rg">EUROPE</span></div>
+      <div class="brief"><b>Latvia:</b> drone violates airspace, NATO jets scrambled. <span class="rg">EUROPE</span></div>
+      <div class="brief"><b>Congo Ebola</b> passes 12,000 cases - 12,021, Thu 26 Nov. <span class="rg">AFRICA</span></div>
+      <div class="brief"><b>Indonesia</b> gold mine flood: 13 dead, 13 missing. <span class="rg">ASIA</span></div>
+      <div class="brief"><b>Hong Kong</b> marks a year since fire killed 168. <span class="rg">ASIA</span></div>
+      <div class="brief"><b>Chess</b> title match level 1.5-1.5 after third draw. <span class="rg">EUROPE</span></div>
+      <div class="brief"><b>UN</b> forecasts zero growth in global maritime trade. <span class="rg">WORLD</span></div>
+    </div>
+    <div>
+      <div class="brief"><b>Bangkok</b> refinery blast injures 9, three critical. <span class="rg">ASIA</span></div>
+      <div class="brief"><b>Ukraine</b> receives remains of 250 soldiers. <span class="rg">EUROPE</span></div>
+      <div class="brief"><b>Five NATO states</b> sign 7.5bn euro vehicle deal. <span class="rg">EUROPE</span></div>
+      <div class="brief"><b>Bank of Korea</b> hikes rates to 3.25% - REPORTED. <span class="rg">ASIA</span></div>
+      <div class="brief"><b>Brazil</b> names new finance minister - REPORTED. <span class="rg">AMERICAS</span></div>
+      <div class="brief"><b>Wall Street</b> reopens; futures rise, shortened session. <span class="rg">AMERICAS</span></div>
+      <div class="brief"><b>Spain</b> heads to Sunday snap election, PP ahead. <span class="rg">EUROPE</span></div>
+      <div class="brief"><b>UK</b> contacts nearly 100,000 former military staff. <span class="rg">EUROPE</span></div>
+    </div>
+    <div>
+      <div class="brief"><b>New UK-EU treaty</b> has 10-year termination clause. <span class="rg">EUROPE</span></div>
+      <div class="brief"><b>BBC</b> finds German boat dealer tied to Channel gangs. <span class="rg">EUROPE</span></div>
+      <div class="brief"><b>Bangladesh</b> garment protests go on; 360 factories shut. <span class="rg">ASIA</span></div>
+      <div class="brief"><b>US and Qatar</b> to aid Venezuela on arrears - REPORTED. <span class="rg">AMERICAS</span></div>
+      <div class="brief"><b>Iraq</b> closes two border crossings in Kurdistan. <span class="rg">MIDEAST</span></div>
+      <div class="brief"><b>West Bank</b> settlers smash foundations of two homes. <span class="rg">MIDEAST</span></div>
+      <div class="brief"><b>NFL:</b> all three games decided in final seconds. <span class="rg">AMERICAS</span></div>
+      <div class="brief"><b>Myanmar</b> defies ICJ genocide ruling - statement 25 Nov. <span class="rg">ASIA</span></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div><b>THE DAY FIRST REPORTED, UTC</b> - EU summit ends after midnight Thu/Fri - NZ final count 2 p.m. NZ Fri - Zelensky BBC published Fri - N. Korea aid halt reported 03:42 UTC Fri - Latvia drone early hours Fri - Asian markets close Fri - Black Friday Nov 27-30</div>
+  <div><b>STILL TO COME</b> - Spain votes Sun 29 Nov - EU summit Dec 17-18 - Chess Game 4 Sat 28 Nov - Macy's parade Sat 28 Nov 8:30 a.m. ET - ECB formal appointment Dec</div>
+</footer>
+
+</div>
+</body>
+</html>
